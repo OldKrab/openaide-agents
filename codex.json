@@ -1,1 +1,6 @@
-[]
+[
+  {
+    "manifest": "{\"agent\":\"codex\",\"release\":1,\"runtimeVersion\":\"0.179.0\",\"minimumOpenAideVersion\":\"0.12.1-beta.1\",\"adapterCommit\":\"4b33a01c1cf3fcde2c156634b6ecebd5b0530c99\",\"sha256\":\"a6a2bab441cf74d8f68d82369dcdfc3c78ba1145b0ce268db59303cc5fc876da\"}",
+    "signature": "l7L6RWlP3/PlErdrNm5G3OJHSFjLgUAifasEEBpDpfZgkffT0rCaeP63PCVXMhI28vEideeSBItvGX+H6t60AQ=="
+  }
+]
