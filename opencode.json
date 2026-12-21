@@ -1,1 +1,6 @@
-[]
+[
+  {
+    "manifest": "{\"agent\":\"opencode\",\"release\":1,\"runtimeVersion\":\"1.19.6\",\"minimumOpenAideVersion\":\"0.12.1-beta.1\",\"sha256\":\"c2918783fb293d32173e9d7e1fb5febc26315846c7d94e75d78247d9847abfc1\"}",
+    "signature": "c5XzR8QJGxzOrn/nVrSiZtC3rGx6t5HtuKS0IeS4LiFmKnHeYBww+U2deIQfGT2vc7YrMev8qc9g5f2D3B9qCg=="
+  }
+]
