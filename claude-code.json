@@ -1,1 +1,6 @@
-[]
+[
+  {
+    "manifest": "{\"agent\":\"claude-code\",\"release\":1,\"runtimeVersion\":\"0.3.355\",\"minimumOpenAideVersion\":\"0.12.1-beta.1\",\"adapterCommit\":\"1e63f1d88fbaf4e9f0b20eace4c1e27362a82c46\",\"sha256\":\"96f9d65342a8e54179bdabf74a34638b50864b8278be5ad30876c8bb3c08a907\"}",
+    "signature": "Pm1SScoNKI++RweA5XwaNmhIJ7dg3EpSyaW5kWpaxQINgM34N9go69B3vF3eUCtAmSJuk7GGiS628nA+iSFHCw=="
+  }
+]
