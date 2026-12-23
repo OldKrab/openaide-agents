@@ -6,5 +6,9 @@
   {
     "manifest": "{\"agent\":\"claude-code\",\"release\":2,\"runtimeVersion\":\"0.3.356\",\"minimumOpenAideVersion\":\"0.12.1-beta.1\",\"adapterCommit\":\"1e63f1d88fbaf4e9f0b20eace4c1e27362a82c46\",\"sha256\":\"4a79ddab781ccdaa641adcd7db59ff2632d41af8b798c83df127dac78821ac1a\"}",
     "signature": "WjXNa7psAJ2AiRmK4+LGBR/jRHIxmmbyXRsc9Sy7kYtODUFZCrJBnWGyePyToRsNBkAwzGYHTb+6A5LmPkVmCg=="
+  },
+  {
+    "manifest": "{\"agent\":\"claude-code\",\"release\":3,\"runtimeVersion\":\"0.3.357\",\"minimumOpenAideVersion\":\"0.12.1-beta.1\",\"adapterCommit\":\"1e63f1d88fbaf4e9f0b20eace4c1e27362a82c46\",\"sha256\":\"d48c9d7361c48ce3edf25a446bf062f74f03adad5a13981c68935b797cfeb100\"}",
+    "signature": "0RfZB+xrs+8u81PyrCgFnIeZzwedFjD8AtVWo3hSMq4PDVvt9jbkQ2T9g8UgScLSH4PPFc/7jANrmv+X/3IwAg=="
   }
 ]
