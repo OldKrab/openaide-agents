@@ -6,5 +6,9 @@
   {
     "manifest": "{\"agent\":\"codex\",\"release\":2,\"runtimeVersion\":\"0.179.0\",\"minimumOpenAideVersion\":\"0.12.1-beta.1\",\"adapterCommit\":\"956ea5bba40fcdc6c26df9c8ac98f22f2bf49dfc\",\"sha256\":\"39bfada51a09e0fd7b8fd7214109813941d23b4afc52f54f39f59756a01ce6a0\"}",
     "signature": "DhajIcnGTZOm51Icpg+iA6WeiPGg5w36QGlZQPnT6Wtbg9jyaFFcEvh6cu/HIvBP9ZH6GjnEjFQYnjVt0YudCg=="
+  },
+  {
+    "manifest": "{\"agent\":\"codex\",\"release\":3,\"runtimeVersion\":\"0.180.0\",\"minimumOpenAideVersion\":\"0.12.1-beta.1\",\"adapterCommit\":\"956ea5bba40fcdc6c26df9c8ac98f22f2bf49dfc\",\"sha256\":\"e106cb1cb5dc422e1fb17cf98e90d27f9cbd7d3ae99a484564d5b64b4278094a\"}",
+    "signature": "TF8SpbyB+rWLtsQ1mRL4QYEtn4U4Nd4M6+XQ7Smq9iANxR8vSs9jwFD/9tMDufvFlYgEfH/774K7LQfSCqxWCA=="
   }
 ]
