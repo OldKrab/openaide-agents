@@ -10,5 +10,9 @@
   {
     "manifest": "{\"agent\":\"claude-code\",\"release\":3,\"runtimeVersion\":\"0.3.357\",\"minimumOpenAideVersion\":\"0.12.1-beta.1\",\"adapterCommit\":\"1e63f1d88fbaf4e9f0b20eace4c1e27362a82c46\",\"sha256\":\"d48c9d7361c48ce3edf25a446bf062f74f03adad5a13981c68935b797cfeb100\"}",
     "signature": "0RfZB+xrs+8u81PyrCgFnIeZzwedFjD8AtVWo3hSMq4PDVvt9jbkQ2T9g8UgScLSH4PPFc/7jANrmv+X/3IwAg=="
+  },
+  {
+    "manifest": "{\"agent\":\"claude-code\",\"release\":4,\"runtimeVersion\":\"0.3.358\",\"minimumOpenAideVersion\":\"0.12.1-beta.1\",\"adapterCommit\":\"1e63f1d88fbaf4e9f0b20eace4c1e27362a82c46\",\"sha256\":\"679922df3c5580d012a4908e78819ca2431e1ec0e74268d380d81cb7cd54beec\"}",
+    "signature": "f091W9FOC3gKebQK2TpAmrG+UywlYgMeXNRQvIu5bt+7Jg+cCyU9gS7vXk9iOAguJDwao02iN0Udt17R5bSWBg=="
   }
 ]
